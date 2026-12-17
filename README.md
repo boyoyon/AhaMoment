@@ -47,8 +47,8 @@
 ・<a href="https://boyoyon.github.io/AhaMoment/data/InformationGeometry.html">情報幾何</a><br>
 ・<a href="https://boyoyon.github.io/AhaMoment/data/Novelist_Haruki.html">小説家・村上春樹</a><br>
 ・<a href="https://boyoyon.github.io/AhaMoment/data/2006_Otto_Loewis_Great_Dreams.html">神経伝達物質(アセチルコリン)</a><br>
-・<a href="https://boyoyon.github.io/AhaMoment/data/theory_of_relativity.html">
-相対性理論</a>
+・<a href="https://boyoyon.github.io/AhaMoment/data/infrared.html">赤外線</a><br>
+・<a href="https://boyoyon.github.io/AhaMoment/data/theory_of_relativity.html">相対性理論</a>
 </p>
 
 
