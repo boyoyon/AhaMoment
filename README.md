@@ -10,6 +10,7 @@
         </p>
 
 <h2>更新項目</h2>
+・<a href="https://boyoyon.github.io/AhaMoment/data/infrared.html">赤外線</a><br>
 ・<a href="https://boyoyon.github.io/AhaMoment/data/alkaliphilic_microorganisms.html">好アルカリ性微生物</a><br>
 
 ---<br>
