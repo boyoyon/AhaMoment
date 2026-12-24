@@ -10,13 +10,9 @@
         </p>
 
 <h2>更新項目</h2>
-・<a href="https://boyoyon.github.io/AhaMoment/data/infrared.html">赤外線</a><br>
-・<a href="https://boyoyon.github.io/AhaMoment/data/alkaliphilic_microorganisms.html">好アルカリ性微生物</a><br>
-
+・<a href="https://boyoyon.github.io/AhaMoment/data/photoelectric_effect.html">光電効果</a><br>
 ---<br>
-・<a href="https://boyoyon.github.io/AhaMoment/data/theory_of_relativity.html">
-相対性理論</a>
-<br>
+・<a href="https://boyoyon.github.io/AhaMoment/data/infrared.html">赤外線</a><br>
 <h2>あ</h2>
 
 <p>
@@ -36,6 +32,7 @@
 ・<a href="https://boyoyon.github.io/AhaMoment/data/PathIntegral.html">経路積分</a><br>
 ・<a href="https://boyoyon.github.io/AhaMoment/data/kuramoto_model.html">蔵本モデル</a><br>
 ・<a href="https://boyoyon.github.io/AhaMoment/data/alkaliphilic_microorganisms.html">好アルカリ性微生物</a><br>
+・<a href="https://boyoyon.github.io/AhaMoment/data/photoelectric_effect.html">光電効果</a><br>
 </p>
 
 </p>
